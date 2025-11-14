@@ -1,0 +1,26 @@
+:root{--green:#0ea5a2;--bg:#f6fbfa;--card:#fff;--text:#07251f}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,Arial,sans-serif;background:var(--bg);color:var(--text);-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:18px}
+.site-header{background:linear-gradient(90deg,var(--green),#2bb6b0);color:#fff;padding:14px;border-bottom:3px solid rgba(0,0,0,0.04)}
+.site-header .wrap{display:flex;align-items:center;gap:12px}
+.logo{width:56px;height:56px;border-radius:10px;object-fit:cover}
+.title-group h1{margin:0;font-size:20px}
+.tag{opacity:.95;margin:4px 0 0 0}
+.card{background:var(--card);padding:14px;border-radius:12px;box-shadow:0 8px 30px rgba(2,60,54,.06);margin-top:18px}
+.stories .story{padding:12px;border-radius:10px;background:linear-gradient(180deg,#fff,#f8fffd);margin-bottom:12px;box-shadow:0 6px 18px rgba(2,60,54,.04)}
+.site-footer{padding:18px;text-align:center;margin-top:18px;color:#4b6b67}
+
+/* Chat UI */
+#chatRoot{position:fixed;right:20px;bottom:20px;z-index:9999}
+.chat-toggle{background:linear-gradient(180deg,var(--green),#04b39e);color:#fff;border:0;padding:12px 16px;border-radius:999px;cursor:pointer;box-shadow:0 10px 30px rgba(2,60,54,.18)}
+.chat-panel{width:360px;max-width:92vw;background:#fff;border-radius:12px;box-shadow:0 20px 60px rgba(2,60,54,.18);overflow:hidden;display:flex;flex-direction:column}
+.chat-panel.hidden{display:none}
+.chat-header{display:flex;justify-content:space-between;align-items:center;padding:12px 14px;border-bottom:1px solid #eef8f6;background:linear-gradient(90deg,rgba(14,165,162,0.08),transparent)}
+.chat-messages{padding:12px;flex:1;overflow:auto;min-height:120px}
+.chat-messages .msg{margin-bottom:10px;padding:10px;border-radius:10px;max-width:85%}
+.msg.user{background:#e6fffb;margin-left:auto}
+.msg.ai{background:#f0fdfb;color:#064e47}
+.chat-form{display:flex;padding:10px;border-top:1px solid #eef8f6}
+.chat-form input{flex:1;padding:10px;border-radius:8px;border:1px solid #e6f6f3;margin-right:8px}
+.send-btn{padding:10px 12px;background:var(--green);color:#fff;border:0;border-radius:8px;cursor:pointer}
+@media(max-width:600px){.chat-panel{width:calc(100vw - 34px);right:10px;left:10px}}
